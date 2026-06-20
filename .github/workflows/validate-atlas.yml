@@ -23,3 +23,12 @@ jobs:
         uses: Atlas-Axis/atlas-validator@main
         with:
           file_path: "composed-atlas.md"
+
+      - name: Environment diagnostics
+        if: always()
+        run: |
+          echo "::group::Runtime environment info"
+          echo "Node: $(node -v 2>/dev/null || echo 'N/A')"
+          echo "Runner: $(uname -a)"
+          echo "Completed diagnostics."
+          echo "::endgroup::"
