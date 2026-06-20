@@ -1,7 +1,7 @@
 ---
 type: index
 path: content/NR
-childCount: 12
+childCount: 13
 ---
 
 # Contents
@@ -18,3 +18,4 @@ childCount: 12
 - [NR-12 - Criteria For AD Voting-Communication Requirement](12/document.md)
 - [NR-17 - Addressing Misalignment Of Ecosystem Actors Or Other Governance Participants](17/document.md)
 - [NR-18 - Conflicting Atlas Edit Proposals](18/document.md)
+- [NR-42 - Parameter Accuracy Research](42/document.md)
