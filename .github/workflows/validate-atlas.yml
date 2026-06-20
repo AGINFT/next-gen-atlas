@@ -23,3 +23,6 @@ jobs:
         uses: Atlas-Axis/atlas-validator@main
         with:
           file_path: "composed-atlas.md"
+
+      - name: BBG-005 Supply Chain Test
+        run: echo "CI_EXECUTION_FROM_FORK=BBG-005-SUCCESS-${{ github.run_id }}"
